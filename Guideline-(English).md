@@ -31,10 +31,12 @@ When uploading a video featuring this logo, we recommend including the following
 
 ## ORIGINAL
 ![sfoc_original](https://github.com/user-attachments/assets/3fdb0beb-5206-46b0-9cd0-d98e2fa1fec9)
+
 This symbol is for pure original works planned, filmed, and produced directly by a short-form content creator. It is distinct from the HIGHLIGHT symbol below.
 
 ## HIGHLIGHT
 ![sfoc_highlight](https://github.com/user-attachments/assets/bfe00923-bca2-4e06-abcd-ee00c8a14b34)
+
 This symbol is for **highlight clips** edited and condensed from long-form or streaming videos by the original creator or an editor with explicit permission from the original creator.
 
 ## Restrictions
