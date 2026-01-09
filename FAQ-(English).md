@@ -4,6 +4,12 @@
 
 A. **It's unfortunate, but I don't have an answer for you.** Whether you choose to confront the unscrupulous uploader directly or use the platform's reporting features, please **handle it yourself**. This campaign is strictly a voluntary declaration of conscience by creators and holds no legal binding power or management obligation.
 
+### Administrator's Note and Practical Constraints
+
+Currently, this campaign is created and managed by [**me alone**](https://github.com/ScopeHyena). Even if I were to come across a video misusing SFOC among the tens of millions of shorts uploaded daily worldwide, **what action could I realistically take?** I would have no other option than to criticize the uploader in the comments or use the platform's report button, just like any of you. I am simply another creator and viewer, not a moderator for these video platforms.
+
+The SFOC symbol is a **tool**, much like a knife, an axe, a hammer, or a pry bar. It can be a useful instrument or a terrible weapon, and its meaning may be diluted depending on its use. Ultimately, proving the value of that "tool" rests solely on the users themselves. If the SFOC symbol is found in a video that violates copyright law, the authority to take action resides with the platform's policies and national laws, not with me. This is precisely why the campaign carries no "legal binding power."
+
 # 2. Management of Misuse
 
 **Q. Why don't you manage or moderate misuse? What is the point of a campaign that operates on a "hands-off" philosophy?**
